@@ -1,0 +1,34 @@
+# Node / general
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+
+# Next.js
+web/.next/
+web/out/
+web/.env.local
+web/.env.development.local
+web/.env.production.local
+web/.env.test.local
+
+# Expo / React Native
+mobile/.expo/
+mobile/.expo-shared/
+mobile/android/
+mobile/ios/
+
+# Build caches
+**/.turbo/
+**/.cache/
+**/.expo/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
+

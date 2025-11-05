@@ -13,7 +13,7 @@ export default function Home() {
           <p className="text-neutral-600 mb-6">Live map of events and chill spots — updated in real-time.</p>
           <div className="flex gap-3">
             <a href="/map" className="px-4 py-2 rounded bg-neutral-900 text-white">Open Map</a>
-            <a href="https://supabase.com" target="_blank" className="px-4 py-2 rounded border">How it works</a>
+            <a href="/auth" className="px-4 py-2 rounded border">Sign in</a>
           </div>
         </div>
         <div className="rounded-2xl border p-4 bg-neutral-50">
